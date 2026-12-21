@@ -1,4 +1,6 @@
-﻿class character{
+﻿using System.Security;
+
+class character{
     public string name;
     public string charType;
     public int health;
@@ -171,5 +173,16 @@ class Program
         {
             Console.Write($"{price}\t");
         }
+    prices.Sort();
+    Array.Reverse(prices);  //for reversing
+    Console.WriteLine();
+    foreach(int price in prices)
+        {
+            Console.Write($"{price}\t");
+        }
+    Console.WriteLine();
+    Console.WriteLine($"The highest price is :- {prices[0]}");
+    
+    
     }
 }
