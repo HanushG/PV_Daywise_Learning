@@ -1,4 +1,6 @@
-﻿class character{
+﻿using System.Security;
+
+class character{
     public string name;
     public string charType;
     public int health;
@@ -165,6 +167,17 @@ class Program
         Console.WriteLine($"character 3:-\nName:-{ch3.name}\nType:-{ch3.charType}\nHealth:-{ch3.health}");
         Console.WriteLine($"character 4:-\nName:-{ch4.name}\nType:-{ch4.charType}\nHealth:-{ch4.health}");
 
-
+// Arrays:- 
+    int [] prices={450,120,890,300};
+    foreach(int price in prices)
+        {
+            Console.Write($"{price}\t");
+        }
+    Array.Reverse(prices);
+    Console.WriteLine();
+    foreach(int price in prices)
+        {
+            Console.Write($"{price}\t");
+        }
     }
 }
