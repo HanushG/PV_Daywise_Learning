@@ -1,8 +1,8 @@
 ﻿using System.Security;
 
-class character{
-    public string name;
-    public string charType;
+class Character{
+    public string name="Guest";
+    public string charType="";
     public int health;
     public bool combatType; //true:- attack, false:- defense
     public bool isAlive=true;
@@ -38,12 +38,11 @@ interface Iattack
 
 
 
-class warriors : character, Iwalk, Iattack{
-    public warriors(string? name=null){
+class Warriors : Character, Iwalk, Iattack{
+    public Warriors(string? name=null){
         if(name!=null){
             this.name=name;
         }
-        else this.name="Guest";
         charType="Warrior";
         health=500;
         combatType=true;
@@ -65,12 +64,11 @@ class warriors : character, Iwalk, Iattack{
 }
 
 
-class dragon : character, Ifly, Iattack, Iheal{
-    public dragon(string? name=null){
+class Dragon : Character, Ifly, Iattack, Iheal{
+    public Dragon(string? name=null){
         if(name!=null){
             this.name=name;
         }
-        else this.name="Guest";
         charType="Dragon";
         health=700;
         combatType=true;
@@ -90,13 +88,12 @@ class dragon : character, Ifly, Iattack, Iheal{
 }
 
 
-class healer : character, Iwalk, Iheal{
+class Healer : Character, Iwalk, Iheal{
     
-    public healer(string? name=null){
+    public Healer(string? name=null){
         if(name!=null){
             this.name=name;
         }
-        else this.name="Guest";
         charType="Healer";
         health=200;
         combatType=false;
@@ -116,12 +113,11 @@ class healer : character, Iwalk, Iheal{
 }
 
 
-class mage : character, Ifly, Iwalk, Iheal, Iattack{
-    public mage(string? name=null){
+class Mage : Character, Ifly, Iwalk, Iheal, Iattack{
+    public Mage(string? name=null){
         if(name!=null){
             this.name=name;
         }
-        else this.name="Guest";
         charType="Mage";
         health=300;
         combatType=true;
@@ -154,13 +150,13 @@ class Program
 {
     public static void Main()
     {
-        var ch1=new warriors();
+        var ch1=new Warriors();
         ch1.attack();
-        var ch2=new dragon("Akash");
+        var ch2=new Dragon("Akash");
         ch2.attack();
-        var ch3=new healer("Anushree");
+        var ch3=new Healer("Anushree");
         ch3.heal();
-        var ch4=new mage("Aahana");
+        var ch4=new Mage("Aahana");
         ch4.heal("warrior");
         Console.WriteLine($"character 1:-\nName:-{ch1.name}\nType:-{ch1.charType}\nHealth:-{ch1.health}");
         Console.WriteLine($"character 2:-\nName:-{ch2.name}\nType:-{ch2.charType}\nHealth:-{ch2.health}");
@@ -196,6 +192,19 @@ class Program
         {
             Console.WriteLine($"- {city}");
         }
+
+//LIST:-
+    var studentScores= new Dictionary<string, int>
+    {
+        {"Aarav",88},
+        {"Priya",94}
+    };
+    foreach(var entry in studentScores)
+        {
+            Console.WriteLine($"{entry.Key}: {entry.Value}" );
+        }
+    // {Unhandled exception. System.ArgumentException: An item with the same key has already been added. Key: Aarav}    studentScores.Add("Aarav",34);
+
 
     }
 }
