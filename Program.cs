@@ -173,11 +173,16 @@ class Program
         {
             Console.Write($"{price}\t");
         }
-    Array.Reverse(prices);
+    prices.Sort();
+    Array.Reverse(prices);  //for reversing
     Console.WriteLine();
     foreach(int price in prices)
         {
             Console.Write($"{price}\t");
         }
+    Console.WriteLine();
+    Console.WriteLine($"The highest price is :- {prices[0]}");
+    
+    
     }
 }
