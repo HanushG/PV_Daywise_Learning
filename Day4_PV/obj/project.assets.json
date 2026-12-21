@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Day4_PV\\OOPS C#.csproj",
+      "projectUniqueName": "C:\\PV_Daywise_Learning\\Day4_PV\\OOPS C#.csproj",
       "projectName": "OOPS C#",
-      "projectPath": "C:\\Day4_PV\\OOPS C#.csproj",
+      "projectPath": "C:\\PV_Daywise_Learning\\Day4_PV\\OOPS C#.csproj",
       "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
-      "outputPath": "C:\\Day4_PV\\obj\\",
+      "outputPath": "C:\\PV_Daywise_Learning\\Day4_PV\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

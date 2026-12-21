@@ -183,6 +183,19 @@ class Program
     Console.WriteLine();
     Console.WriteLine($"The highest price is :- {prices[0]}");
     
-    
+    var cities =new List<string>{"Jaipur","Delhi","Mumbai"};
+    Console.WriteLine($"Total Cities:- {cities.Count}");
+
+    foreach(string city in cities)
+        {
+            Console.WriteLine($"- {city}");
+        }
+    cities.Add("Surat");
+    cities.Remove("Delhi");
+    foreach(string city in cities)
+        {
+            Console.WriteLine($"- {city}");
+        }
+
     }
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OOPS C#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d729072b590d5ca61cc9d07dbfaa25bbcdf94a07")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f5dfaf8e2900764398f870c2eed01eacd94579d")]
 [assembly: System.Reflection.AssemblyProductAttribute("OOPS C#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OOPS C#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
