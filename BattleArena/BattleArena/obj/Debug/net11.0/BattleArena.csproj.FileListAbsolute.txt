@@ -1,0 +1,16 @@
+C:\PV_Daywise_Learning\BattleArena\BattleArena\bin\Debug\net11.0\BattleArena.exe
+C:\PV_Daywise_Learning\BattleArena\BattleArena\bin\Debug\net11.0\BattleArena.deps.json
+C:\PV_Daywise_Learning\BattleArena\BattleArena\bin\Debug\net11.0\BattleArena.runtimeconfig.json
+C:\PV_Daywise_Learning\BattleArena\BattleArena\bin\Debug\net11.0\BattleArena.runtimeconfig.dev.json
+C:\PV_Daywise_Learning\BattleArena\BattleArena\bin\Debug\net11.0\BattleArena.dll
+C:\PV_Daywise_Learning\BattleArena\BattleArena\bin\Debug\net11.0\BattleArena.pdb
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\BattleArena.GeneratedMSBuildEditorConfig.editorconfig
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\BattleArena.AssemblyInfoInputs.cache
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\BattleArena.AssemblyInfo.cs
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\BattleArena.csproj.CoreCompileInputs.cache
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\BattleArena.dll
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\refint\BattleArena.dll
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\BattleArena.pdb
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\BattleArena.genruntimeconfig.cache
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\ref\BattleArena.dll
+C:\PV_Daywise_Learning\BattleArena\BattleArena\obj\Debug\net11.0\BattleAr.1DC8F48C.Up2Date
