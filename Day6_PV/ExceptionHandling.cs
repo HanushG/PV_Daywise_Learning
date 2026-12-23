@@ -1,5 +1,6 @@
 #: property PublishAot=false
 using System;
+using System.Security.Cryptography.X509Certificates;
 
 class Program
 {
@@ -39,5 +40,8 @@ class Program
             // Always executes, whether an exception occurred or not
             Console.WriteLine("Execution attempt finished. Cleaning up resources...");
         }
+
+        List<string> ls= new List<string>();
+        
     }
 }
